@@ -1,0 +1,33 @@
+/* The Lantern Keeper's Attic — page chrome. The game itself is painted on canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #17101f;
+  color: #f3e6c8;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 12px 4px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px solid #6b4a2f;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  background: #241a33;
+  cursor: default;
+}
+
+#hint {
+  margin: 8px 2px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #cbb98f;
+  text-align: center;
+}
